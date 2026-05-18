@@ -1,1 +1,1 @@
-git status
+console.log("Admin Dashboard Loaded Successfully");
